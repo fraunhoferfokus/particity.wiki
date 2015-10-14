@@ -3,12 +3,17 @@
  - Refactor/rewrite JS
 
 *0.9.4* Planned (~December 2015)
- - Provide portlet for installation
- - Split portlet_data into several modules
- - Add WYSIWYG-editor for certain fields
+ - Provide portlet for installation (setup of default roles/users/pages/layouts/portlets)
+ - Split portlet_data into several modules (one data-core)
+ - Add WYSIWYG-editor for certain fields (newsletter-templates, organisation description)
+ - Add configuration switch for social media (do not display integration if disabled)
+ - Add configuration switch for moderation of organisations/offers (enable/disable)
+ - Add configuration switch for newsletter (enable/disable)
+ - Harden input fields (disallow tags)
 
 *0.9.3* Planned ("soon", ~October 2015)
  - Portlet for radial search
+ - Clean-up theme and layout-templates (add preview-images, remove styling)
 
 **0.9.2** Released 08-20-2015
  - Official release
