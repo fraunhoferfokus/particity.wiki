@@ -1,4 +1,11 @@
-*0.9.5* Planned
+*1.0.0* Vision (2016)
+ - Add (optional) registration of visitors, allowing commitment to search results
+ - Add (moderated) rating for organisations and registered users
+ - Provide an exemplary (android) app that uses GPS + the remote REST-API for radial searches
+ - Provide import/export for migration+backup purposes
+ - Provide (optional) search and referencing of remote Particity-instances
+
+*0.9.5* Planned (Q1/2016)
  - Provide open REST-API
  - Refactor/rewrite JS
 
@@ -7,7 +14,7 @@
  - Split portlet_data into several modules (one data-core)
  - Add WYSIWYG-editor for certain fields (newsletter-templates, organisation description)
  - Add configuration switch for social media (do not display integration if disabled)
- - Add configuration switch for moderation of organisations/offers (enable/disable)
+ - Add configuration switch for moderation of organisations/ (enable/disable)
  - Add configuration switch for newsletter (enable/disable)
  - Harden input fields (disallow tags)
 
