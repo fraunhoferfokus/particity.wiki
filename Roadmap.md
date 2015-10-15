@@ -18,7 +18,7 @@
  - Add configuration switch for newsletter (enable/disable)
  - Harden input fields (disallow tags)
 
-*0.9.3* Planned ("soon", ~October 2015)
+**0.9.3** [Released](https://github.com/fraunhoferfokus/particity/releases/tag/v0.9.3) 10-15-2015
  - Portlet for radial search
  - Fix modals on mobile devices
  - Clean-up theme and layout-templates (add preview-images, remove styling)
