@@ -14,12 +14,13 @@
  - Split portlet_data into several modules (one data-core)
  - Add WYSIWYG-editor for certain fields (newsletter-templates, organisation description)
  - Add configuration switch for social media (do not display integration if disabled)
- - Add configuration switch for moderation of organisations/ (enable/disable)
+ - Add configuration switch for moderation of organisations/offers (enable/disable)
  - Add configuration switch for newsletter (enable/disable)
  - Harden input fields (disallow tags)
 
 *0.9.3* Planned ("soon", ~October 2015)
  - Portlet for radial search
+ - Fix modals on mobile devices
  - Clean-up theme and layout-templates (add preview-images, remove styling)
 
 **0.9.2** Released 08-20-2015
