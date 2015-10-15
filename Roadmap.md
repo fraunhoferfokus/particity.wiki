@@ -2,7 +2,6 @@
  - Add (optional) registration of visitors, allowing commitment to search results
  - Add (moderated) rating for organisations and registered users
  - Provide an exemplary (android) app that uses GPS + the remote REST-API for radial searches
- - Provide import/export for migration+backup purposes
  - Provide (optional) search and referencing of remote Particity-instances
 
 *0.9.5* Planned (Q1/2016)
@@ -17,6 +16,8 @@
  - Add configuration switch for moderation of organisations/offers (enable/disable)
  - Add configuration switch for newsletter (enable/disable)
  - Harden input fields (disallow tags)
+ - Provide import/export for migration+backup purposes
+ - Provide a servlet-filter for securing Liferay
 
 **0.9.3** [Released](https://github.com/fraunhoferfokus/particity/releases/tag/v0.9.3) 10-15-2015
  - Portlet for radial search
