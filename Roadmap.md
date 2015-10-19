@@ -7,6 +7,8 @@
 *0.9.5* Planned (Q1/2016)
  - Provide open REST-API
  - Refactor/rewrite JS
+ - Add DB structure for multilingual categories; provide an English translation of UI-elements
+ - Research more ways for an easy deployment (e.g. docker/vagrant/ansible, redistributed Liferay in a ZIP, Installer, or similar)
 
 *0.9.4* Planned (~December 2015)
  - Provide portlet for installation (setup of default roles/users/pages/layouts/portlets)
