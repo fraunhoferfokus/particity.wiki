@@ -13,6 +13,7 @@
 *0.9.5* Planned (Q1/2016)
  - Provide open REST-API
  - Refactor/rewrite JS
+ - Add configuration option for geolocation-service and map-tiles server
  - Add DB structure for multilingual categories; provide an English translation of UI-elements
  - Research more ways for an easy deployment (e.g. docker/vagrant/ansible, redistributed Liferay in a ZIP, Installer, or similar), integrate with quay.io
  - Test-Cases! (integrate with travis-ci, coveralls.io)
