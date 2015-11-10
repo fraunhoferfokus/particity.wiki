@@ -33,7 +33,9 @@ with the results at PARTICITY_SUITE/target/staging
  - Copy all binaries/WARs to LIFERAY_HOME/deploy
  - Grab a coffee
  - Login as portal administrator (User: admin@particity.de Password: test)
- 
+
+## Configuration: 
+
  1. Configure your portal to allow login via E-Mail/Password and add "Engagement Organisation" to the default roles a newly created user gets assigned to
 
  2. Add content to the welcome site and reference the search (/suche), the newletter registration (/register/user), the organisation registration (/register/organisation), optionally add the portlet providing a summary of the 3 latest entries.
