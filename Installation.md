@@ -32,44 +32,18 @@ with the results at PARTICITY_SUITE/target/staging
  - Start the liferay portal and configure settings according to your needs. At install-time optionally provide details about your data storage. A detailed guide regarding setup and use of Liferay can be found in [the official documentation](https://www.liferay.com/de/documentation/liferay-portal/6.2/user-guide). 
  - Copy all binaries/WARs to LIFERAY_HOME/deploy
  - Grab a coffee
- - Login as portal administrator
- - Add the following roles to liferay (consult [here](https://www.liferay.com/de/documentation/liferay-portal/6.2/user-guide/-/ai/roles-and-permissions-liferay-portal-6-2-user-guide-16-en) for instructions)
-
-   - **Engagement Organisation** - Role for organisations
-   - **Engagement Verwaltung** - Role for management (moderators)
-   - **Engagement Administration** - Role for administration of data-structures and other administrative tasks
-
- 1. Provide your portal with a basic setup (sites, content) and proper permissions. You should at least include space for
-  - The search form (public)
-  - The newsletter registration form (public)
-  - Newsletter configuration (public)
-  - The organisation registration form (public)
-  - The organisation backend (restricted to role "Engagement Organisation")
-  - The management backend (restricted to role "Engagement Verwaltung")
-  - The administration backend (restricted to role "Engagement Administration")
-  - (optional) the login profile (restricted to all members of your site, e.g. "Engagement Administration", "Engagement Organisation" and "Engagement Verwaltung")
+ - Login as portal administrator (User: admin@particity.de Password: test)
  
- 2. Configure your portal to allow login via E-Mail/Password and add "Engagement Organisation" to the default roles a newly created user gets assigned to
+ 1. Configure your portal to allow login via E-Mail/Password and add "Engagement Organisation" to the default roles a newly created user gets assigned to
 
- 3. Add portlets to the sites you just created. Portlets can be found under the topic "Particity" and provide the following functionality
-
-  - **Admin Backend** - Backend GUI for role "Engagement Administration"
-  - **Login Form** - (optional) Inline Form for Login/Registration, already included in the provided theme and visible on all sites 
-  - **Login Profile** - Clean and simple form for changing username/password 
-  - **Login Redirect** - (optional) When the provided login-form is not used, this portlet will redirect any user to their corresponding backend after login 
-  - **Newsletter Registration Form** - Registration form for newsletters  
-  - **Newsletter Configuration** - Configuration form for newsletters  
-  - **Organisation Registration Form** - Registration form for organisations  
-  - **Organisation Backend** - Backend GUI for role "Engagement Organisation"
-  - **Search** - Search portlet  
-  - **Management** - Backend GUI for role "Engagement Verwaltung"                             
+ 2. Add content to the welcome site and reference the search (/suche), the newletter registration (/register/user), the organisation registration (/register/organisation), optionally add the portlet providing a summary of the 3 latest entries.
 
  4. Add a user with the role "Engagement Administration" (or supply the role to your default on-site administrator)
 
  5. Add a user with the role "Engagement Verwaltung" (or supply the role to your default on-site administrator) 
 
- 6. Login as user with the role "Engagement Administrator" and open the page, where the portlet "AdHoc Admin" is deployed. Add content to the basic data-lists for search, services, countries and work-times
+ 6. Login as user with the role "Engagement Administrator" and add content to the basic data-lists for search, services, countries and work-times
 
- 7. Login as user with the role "Engagement Verwaltung" and open the page, where the portlet "AdHoc Verwaltung" is deployed. Use the Configuration to tweak basic aspects of your site
+ 7. Login as user with the role "Engagement Verwaltung" and and use the Configuration to tweak basic aspects of your site
 
  8. Done.
