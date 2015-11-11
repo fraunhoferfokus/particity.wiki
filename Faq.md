@@ -10,12 +10,16 @@
         <category name="de.fraunhofer">
                 <priority value="ALL" />
         </category>
+
+        <category name="de.particity">
+                <priority value="ALL" />
+        </category>
         
         <category name="org.apache.jsp.pages">
                 <priority value="ALL" />
         </category>
     </log4j:configuration>
-Additionally, place a log4j DTD in the same directory. You can get it from [here](https://opensource.apple.com/source/CPANInternal/CPANInternal-62/Log-Log4perl/xml/log4j-1.2.dtd?txt)
+Additionally, place a log4j DTD (log4j.dtd) in the same directory. You can get it from [here](https://opensource.apple.com/source/CPANInternal/CPANInternal-62/Log-Log4perl/xml/log4j-1.2.dtd?txt)
 ___
  Q: How do I disable caching (e.g. themes, JS and CSS) in Liferay?  
  A: Edit LIFERAY_HOME/TOMCAT_HOME/webapps/ROOT/WEB-INF/classes/portal-ext.properties and insert
