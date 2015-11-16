@@ -29,16 +29,19 @@ with the results at PARTICITY_SUITE/target/staging
   
 ## Setup:
 
- - Start the liferay portal and configure settings according to your needs. At install-time optionally provide details about your data storage. A detailed guide regarding setup and use of Liferay can be found in [the official documentation](https://www.liferay.com/de/documentation/liferay-portal/6.2/user-guide). 
- - Copy all binaries/WARs to LIFERAY_HOME/deploy
- - Grab a coffee
- - Login as portal administrator (User: admin@particity.de Password: test)
+ 1. Start the liferay portal and configure settings according to your needs. At install-time optionally provide details about your data storage. A detailed guide regarding setup and use of Liferay can be found in [the official documentation](https://www.liferay.com/de/documentation/liferay-portal/6.2/user-guide). 
+
+ 2. Copy all binaries/WARs to LIFERAY_HOME/deploy
+
+ 3. Grab a coffee
+
+ 4. Login as portal administrator (User: admin@particity.de Password: test)
 
 ## Configuration: 
 
  1. Configure your portal to allow login via E-Mail/Password and add "Engagement Organisation" to the default roles a newly created user gets assigned to
 
- 2. Add content to the welcome site and reference the search (/suche), the newletter registration (/register/user), the organisation registration (/register/organisation), optionally add the portlet providing a summary of the 3 latest entries.
+ 2. Optionally add content to the welcome site and reference the newletter registration (/register/user) where adequate.
 
  4. Add a user with the role "Engagement Administration" (or supply the role to your default on-site administrator)
 
