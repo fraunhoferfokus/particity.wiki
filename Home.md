@@ -4,5 +4,5 @@ The term "Particity" originates from the adjective participatory as well as the 
 
  * [[Features|Features]]
  * [[Installation|Installation]] (for the hasty: [[Docker|Docker]])
- * [[Realeases/Roadmap|Roadmap]]
+ * [[Releases/Roadmap|Roadmap]]
  * [[FAQ|Faq]]
