@@ -18,7 +18,7 @@
  - Research more ways for an easy deployment (e.g. docker/vagrant/ansible, redistributed Liferay in a ZIP, Installer, or similar), integrate with quay.io
  - Test-Cases! (integrate with travis-ci, coveralls.io)
 
-*0.9.4* Planned (~December 2015)
+*0.9.4* Planned (planned: December 2015, *2 weeks delay assumed*)
  - Provide portlet for installation (setup of default roles/users/pages/layouts/portlets)
  - Split portlet_data into several modules (one data-core)
  - Add WYSIWYG-editor for certain fields (newsletter-templates, organisation description)
