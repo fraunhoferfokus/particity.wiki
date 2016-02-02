@@ -10,15 +10,14 @@
  - Stable formats
  - More testing
 
-*0.9.5* Planned (Q1/2016)
+*0.9.5* Planned (Q2/2016)
  - Provide open REST-API
  - Refactor/rewrite JS
- - Add configuration option for geolocation-service and map-tiles server
  - Add DB structure for multilingual categories; provide an English translation of UI-elements
  - Research more ways for an easy deployment (e.g. docker/vagrant/ansible, redistributed Liferay in a ZIP, Installer, or similar), integrate with quay.io
  - Test-Cases! (integrate with travis-ci, coveralls.io)
 
-*0.9.4* Planned (planned: December 2015, *2 weeks delay assumed*)
+*0.9.4* [RC1 Released](https://github.com/fraunhoferfokus/particity/releases/tag/v0.9.4-rc1) 02-02-2016
  - Provide portlet for installation (setup of default roles/users/pages/layouts/portlets)
  - Split portlet_data into several modules (one data-core)
  - Add WYSIWYG-editor for certain fields (newsletter-templates, organisation description)
@@ -28,6 +27,7 @@
  - Harden input fields (disallow tags)
  - Provide import/export for migration+backup purposes
  - Provide a servlet-filter for securing Liferay
+ - Add configuration option for geolocation-service and map-tiles server
 
 **0.9.3** [Released](https://github.com/fraunhoferfokus/particity/releases/tag/v0.9.3) 10-15-2015
  - Portlet for radial search
