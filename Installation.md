@@ -1,17 +1,6 @@
 # Installation
 
-The following steps describe how to get the system up and running.
-
-## Prerequisites:
-
- - JDK 1.8.xy (http://www.oracle.com/technetwork/java/javase/downloads/index.html)
- - Liferay Portal 6.2CE GA4 (https://www.liferay.com/de/downloads/liferay-portal/available-releases) located at LIFERAY_HOME
- - (optional for Liferay) RDBMS of your choice, e.g. MySQL, Oracle, Postgres, etc.
- - (optional for building) Maven 3.x (http://maven.apache.org/download.html)
- - Project sources located at PARTICITY_SUITE
- - **Accept the [OSM usage policy](https://wiki.openstreetmap.org/wiki/Tile.openstreetmap.org/Usage_policy) regarding OSM titles. If you don't meet the requirements, you'll need to provide and specify the title provider accordingly.**
- We're looking forward to get this configuration done in the frontend in one of our next releases. Stay tuned!
- 
+Documentation on setup and configuration moved [here](https://github.com/fraunhoferfokus/particity/tree/master/docs).
 
 ## Build (optional):
 
@@ -26,29 +15,3 @@ To additionally build the site documentation, do
 
 
 with the results at PARTICITY_SUITE/target/staging
-  
-## Setup:
-
- 1. Start the liferay portal and configure settings according to your needs. At install-time optionally provide details about your data storage. A detailed guide regarding setup and use of Liferay can be found in [the official documentation](https://www.liferay.com/de/documentation/liferay-portal/6.2/user-guide). 
-
- 2. Copy all binaries/WARs to LIFERAY_HOME/deploy
-
- 3. Grab a coffee
-
- 4. Login as portal administrator (User: admin@particity.de Password: test)
-
-## Configuration: 
-
- 1. Configure your portal to allow login via E-Mail/Password and add "Engagement Organisation" to the default roles a newly created user gets assigned to
-
- 2. Optionally add content to the welcome site and reference the newletter registration (/register/user) where adequate.
-
- 4. Add a user with the role "Engagement Administration" (or supply the role to your default on-site administrator)
-
- 5. Add a user with the role "Engagement Verwaltung" (or supply the role to your default on-site administrator) 
-
- 6. Login as user with the role "Engagement Administrator" and add content to the basic data-lists for search, services, countries and work-times
-
- 7. Login as user with the role "Engagement Verwaltung" and and use the Configuration to tweak basic aspects of your site
-
- 8. Done.
